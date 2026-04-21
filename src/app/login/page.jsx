@@ -1,7 +1,12 @@
+import Title from "@/components/Title";
 import React from "react";
 
 const Login = () => {
-  return <div>Welcome to Login Page</div>;
+  return (
+    <div>
+      <Title>Welcome to Login Page</Title>
+    </div>
+  );
 };
 
 export default Login;
